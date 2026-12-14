@@ -165,6 +165,7 @@
 | [1264-maximum-number-of-words-you-can-type](https://github.com/Abhigna-arsam/Leetcode/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1547-destination-city](https://github.com/Abhigna-arsam/Leetcode/tree/master/1547-destination-city) |
 | [1746-largest-substring-between-two-equal-characters](https://github.com/Abhigna-arsam/Leetcode/tree/master/1746-largest-substring-between-two-equal-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/Abhigna-arsam/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Abhigna-arsam/Leetcode/tree/master/1960-check-if-the-sentence-is-pangram) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/Abhigna-arsam/Leetcode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2025-redistribute-characters-to-make-all-strings-equal](https://github.com/Abhigna-arsam/Leetcode/tree/master/2025-redistribute-characters-to-make-all-strings-equal) |
